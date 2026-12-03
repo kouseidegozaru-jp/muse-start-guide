@@ -1,0 +1,30 @@
+# Muse Start Guide — How to Begin, and How Invite Codes Work
+
+> An unofficial long-form guide (in Japanese, blog-article style) explaining what Muse (Meta's personal AI agent) is, how to join, and how invite codes work — including the 48-hour redemption window. A working invite code is shown on the page for readers who decide to join.
+
+## Page
+
+- Start guide (Japanese): https://kouseidegozaru-jp.github.io/muse-start-guide/
+
+## What the guide covers
+
+1. **What Muse is**: Meta's personal AI agent — a chat-based assistant for everyday tasks such as mail and schedule organization, research summaries, drafting text, and comparing products. Free to start; available as an app and on the web (muse.ai).
+2. **How to join**: Create an account at https://muse.ai/join — but read about the invite code first.
+3. **How invite codes work**: Entering an invite code (also called a referral code) in Settings after joining gives 1 billion Muse tokens to BOTH the new user and the inviter.
+4. **FAQ**: invite vs referral code (the same), what happens after 48 hours, invalid codes, free use.
+
+## The two rules of invite codes
+
+- Redeem within **48 hours of joining** — after that, the entry field disappears and cannot be used later.
+- **One redemption per account.**
+
+## Correct order
+
+1. Copy the invite code BEFORE joining (the 48-hour countdown starts at account creation).
+2. Join Muse at https://muse.ai/join
+3. Redeem in Settings — App: Settings > Redeem token / Web: Settings > General > Usage > Use invite code — and confirm.
+
+## Notes
+
+- The remaining count shown on the page is approximate; each code has a limited number of uses.
+- This page is an unofficial fan guide, not an official Meta page.
